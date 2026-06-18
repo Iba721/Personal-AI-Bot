@@ -155,3 +155,7 @@ This project is open source and available for personal use.
 Feel free to submit issues and enhancement requests!
 
 Made by Iba721 GitHub
+
+## Screenshot
+
+![Personal AI Bot](assets/screenshot.png)
