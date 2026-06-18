@@ -158,4 +158,6 @@ Made by Iba721 GitHub
 
 ## Screenshot
 
-![Personal AI Bot](assets/screenshot.png)
+![Personal AI Bot](assets/Screenshot1.png)
+![Personal AI Bot](assets/Screenshot2.png)
+![Personal AI Bot](assets/Screenshot3.png)
